@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=220&section=header&text=Chat%20UI%20App&fontSize=52&fontColor=F0F6FC&fontAlignY=38&desc=Flutter%20Dark-Theme%20Chat%20Interface%20Prototype&descAlignY=58&descSize=18&descColor=D8ECEC&animation=fadeIn" width="100%" alt="Chat UI App Header Banner" />
+<img src="assets/banner.svg" width="100%" alt="Chat UI App Header Banner" />
 
 <br />
 
@@ -200,6 +200,6 @@ chat_ui_app/
 <div align="center">
 
 <!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,45:396685,100:21384A&height=120&section=footer" width="100%" alt="Chat UI App Footer Banner" />
+<img src="assets/footer.svg" width="100%" alt="Chat UI App Footer Banner" />
 
 </div>
